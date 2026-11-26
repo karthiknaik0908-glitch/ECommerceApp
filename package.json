@@ -1,0 +1,12 @@
+{
+  "name": "ecommerceapp",
+  "version": "1.0.0",
+  "description": "Full-stack E-Commerce Web Application",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && node seed/seed.js"
+  }
+}
